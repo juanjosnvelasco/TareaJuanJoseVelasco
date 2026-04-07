@@ -14,7 +14,7 @@ import java.util.List;
 
 public class VistaDimayor {
 
-    // Muestra el listado completo de todos los equipos
+   
     public void mostrarListado(List<Equipo> equipos) {
         System.out.println("╔════════════════════════════════════════════════════════════════════════════╗");
         System.out.println("║                  LISTADO DE EQUIPOS - DIMAYOR 2026                          ║");
@@ -25,14 +25,14 @@ public class VistaDimayor {
         }
     }
 
-    // Muestra el mayor puntaje alcanzado
+    
     public void mostrarMayorPuntaje(int maxPuntos) {
         System.out.println("╔════════════════════════════════════════════════════════════════════════════╗");
         System.out.println("║                 MAYOR PUNTAJE ALCANZADO: " + maxPuntos + " PUNTOS                  ║");
         System.out.println("╚════════════════════════════════════════════════════════════════════════════╝\n");
     }
 
-    // Muestra los equipos que tienen el mayor puntaje (puede haber empate)
+    
     public void mostrarEquiposLideres(List<Equipo> lideres) {
         System.out.println("EQUIPOS CON EL MAYOR PUNTAJE:");
         for (Equipo e : lideres) {
@@ -41,7 +41,7 @@ public class VistaDimayor {
         System.out.println("\nTotal de equipos con el máximo puntaje: " + lideres.size());
     }
 
-    // Mensaje genérico
+    
     public void mostrarMensaje(String mensaje) {
         System.out.println(mensaje);
     }
