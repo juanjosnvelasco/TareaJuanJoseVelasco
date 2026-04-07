@@ -8,6 +8,20 @@ package modelo;
  *
  * @author juanc
  */
-public class EquipoDimayor {
-    
+public class EquipoDimayor extends Equipo {
+
+    public EquipoDimayor(String nombre, int pg, int pe, int pp) {
+        super(nombre, pg, pe, pp);
+    }
+
+    public EquipoDimayor(String nombre) {
+        super(nombre);
+    }
+
+    @Override
+    public void mostrarInfo() {
+        System.out.println("═══════════════════════════════════════════════");
+        super.mostrarInfo();
+        System.out.println("═══════════════════════════════════════════════\n");
+    }
 }
