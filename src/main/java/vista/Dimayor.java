@@ -10,8 +10,7 @@ package vista;
  */
 
 
-
-import controlador.ControladorDimayor;   // ← Cambiado aquí
+import controlador.ControladorDimayor;   
 
 public class Dimayor {
 
@@ -19,7 +18,7 @@ public class Dimayor {
         
         System.out.println("Iniciando sistema DIMAYOR...\n");
         
-        ControladorDimayor controlador = new ControladorDimayor();   // ← Cambiado aquí
+        ControladorDimayor controlador = new ControladorDimayor();   
         controlador.ejecutar();
     }
 }
