@@ -8,6 +8,7 @@ package modelo;
  *
  * @author juanc
  */
+
 public class EquipoDimayor extends Equipo {
 
     public EquipoDimayor(String nombre, int pg, int pe, int pp) {
@@ -18,10 +19,11 @@ public class EquipoDimayor extends Equipo {
         super(nombre);
     }
 
+    // Versión limpia sin caracteres especiales
     @Override
     public void mostrarInfo() {
-        System.out.println("═══════════════════════════════════════════════");
+        System.out.println("--------------------------------------------------------------------");
         super.mostrarInfo();
-        System.out.println("═══════════════════════════════════════════════\n");
+        System.out.println("--------------------------------------------------------------------");
     }
 }

@@ -26,28 +26,27 @@ public class ControladorDimayor {
     }
 
     private void inicializarEquipos() {
-        
-        equipos.add(new EquipoDimayor("Atlético Nacional", 12, 3, 2));
+        equipos.add(new EquipoDimayor("Atletico Nacional", 12, 3, 2));
         equipos.add(new EquipoDimayor("Deportes Tolima", 10, 5, 2));
         equipos.add(new EquipoDimayor("Junior", 9, 4, 4));
         equipos.add(new EquipoDimayor("Millonarios", 8, 6, 3));
-        equipos.add(new EquipoDimayor("Independiente Medellín", 8, 4, 5));
-        equipos.add(new EquipoDimayor("América de Cali", 7, 5, 5));
+        equipos.add(new EquipoDimayor("Independiente Medellin", 8, 4, 5));
+        equipos.add(new EquipoDimayor("America de Cali", 7, 5, 5));
         equipos.add(new EquipoDimayor("Once Caldas", 7, 4, 6));
         equipos.add(new EquipoDimayor("Santa Fe", 6, 7, 4));
         equipos.add(new EquipoDimayor("Deportivo Pasto", 6, 5, 6));
-        equipos.add(new EquipoDimayor("Atlético Bucaramanga", 6, 4, 7));
+        equipos.add(new EquipoDimayor("Atletico Bucaramanga", 6, 4, 7));
 
         equipos.add(new EquipoDimayor("Deportivo Pereira", 5, 6, 6));
         equipos.add(new EquipoDimayor("La Equidad", 5, 5, 7));
-        equipos.add(new EquipoDimayor("Águilas Doradas", 5, 4, 8));
+        equipos.add(new EquipoDimayor("Aguilas Doradas", 5, 4, 8));
         equipos.add(new EquipoDimayor("Fortaleza CEIF", 4, 6, 7));
-        equipos.add(new EquipoDimayor("Boyacá Chicó", 4, 5, 8));
+        equipos.add(new EquipoDimayor("Boyaca Chico", 4, 5, 8));
         equipos.add(new EquipoDimayor("Deportivo Cali", 4, 4, 9));
         equipos.add(new EquipoDimayor("Envigado FC", 3, 6, 8));
         equipos.add(new EquipoDimayor("Alianza FC", 3, 5, 9));
-        equipos.add(new EquipoDimayor("Cúcuta Deportivo", 3, 4, 10));
-        equipos.add(new EquipoDimayor("Unión Magdalena", 2, 5, 10));
+        equipos.add(new EquipoDimayor("Cucuta Deportivo", 3, 4, 10));
+        equipos.add(new EquipoDimayor("Union Magdalena", 2, 5, 10));
     }
 
     public void ejecutar() {

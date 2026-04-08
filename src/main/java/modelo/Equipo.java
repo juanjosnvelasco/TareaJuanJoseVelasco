@@ -23,7 +23,7 @@ public class Equipo {
         this.pg = pg;
         this.pe = pe;
         this.pp = pp;
-        this.pj = pg + pe + pp;        
+        this.pj = pg + pe + pp;   
     }
 
     
@@ -43,11 +43,25 @@ public class Equipo {
     }
 
     
-    public String getNombre() { return nombre; }
-    public int getPg() { return pg; }
-    public int getPe() { return pe; }
-    public int getPp() { return pp; }
-    public int getPj() { return pj; }
+    public String getNombre() {
+        return nombre;
+    }
+
+    public int getPg() {
+        return pg;
+    }
+
+    public int getPe() {
+        return pe;
+    }
+
+    public int getPp() {
+        return pp;
+    }
+
+    public int getPj() {
+        return pj;
+    }
 
     @Override
     public String toString() {
